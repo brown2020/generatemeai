@@ -1,0 +1,31 @@
+{
+  "session": {
+    "path": "/api/auth/session",
+    "body": {
+      "idToken": "{{ID_TOKEN}}"
+    },
+    "headers": {
+      "x-auth-session": "1"
+    }
+  },
+  "checks": [
+    {
+      "path": "/api/profile",
+      "expect": [
+        200
+      ]
+    },
+    {
+      "path": "/api/images",
+      "expect": [
+        200
+      ]
+    },
+    {
+      "path": "/api/profile/payments",
+      "expect": [
+        200
+      ]
+    }
+  ]
+}
